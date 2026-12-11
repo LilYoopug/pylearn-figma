@@ -1,0 +1,20 @@
+# backup copies of the design file
+backup_v57_*.figcraft
+SAFE_v57_backup.figcraft
+
+# handoff bundles and archives
+*.zip
+*.tar.gz
+*.asc
+
+# scratch / probe output
+_proto_test.html
+_probe.figcraft
+*_base.png
+*.dot
+
+# editor / OS
+.DS_Store
+*.swp
+__pycache__/
+*.pyc

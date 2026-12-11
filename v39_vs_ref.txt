@@ -1,0 +1,35 @@
+1 01 Onboarding name 0.75
+2 02 Onboarding level 2.99
+3 03 learn home 1.55
+4 04 learn lesson popover 1.5
+5 05 materi list 2.74
+6 06 Settings 1.62
+7 07 Materi reader locked 0.8
+8 08 materi reader current 3.6
+9 09 Exam intro 1.85
+10 10 Exam quiz 1 choice 2.71
+11 11 Exam quiz 2 cloze 2.3
+12 12 Exam quiz 4 arrange 2.89
+13 13 Exam case study 6.1
+14 14 Classic study runnable 1.61
+15 15 Classic study runnable output 1.58
+16 16 Classic choice 0.99
+17 17 Classic cloze 1.8
+18 18 Classic arrange 1.3
+19 19 Classic code 1.24
+20 20 Classic summary 6.55
+21 21 Lesson exit dialog 1.14
+22 22 Studio materi tab 4.05
+23 23 Studio code tab 2.87
+24 24 Studio completed 7.1
+25 25 Exam quiz 1 wrong 3.15
+26 26 Exam quiz 3 choice 2.1
+27 27 Exam failed hearts 2.87
+28 28 Exam failed timeout 2.87
+29 29 Classic wrong answer 3.45
+30 30 Studio incorrect 5.75
+31 31 Studio hint open 5.47
+32 32 Studio solution open 4.88
+33 33 materi reader done 3.68
+34 34 Lesson not found 0.11
+35 35 Topic not found 0.74
